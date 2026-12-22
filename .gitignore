@@ -1,0 +1,16 @@
+# Local user configuration (contains personal desktop paths & location)
+config.json
+
+# Local virtual environments & build outputs
+.venv/
+bin/
+obj/
+*.exe
+*.zip
+selftest_report.txt
+
+# Editor / OS junk
+.vs/
+.vscode/
+Thumbs.db
+desktop.ini
